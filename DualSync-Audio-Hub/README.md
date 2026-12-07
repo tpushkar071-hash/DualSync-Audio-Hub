@@ -103,18 +103,18 @@ DualSync captures Windows system audio via WASAPI Loopback, routes PCM samples t
 
 ## 📥 Installation
 
-### Option 1 — Windows Setup Installer (Recommended)
-1. Download the latest installer from the [Releases](https://github.com/Aditesh-Singh/DualSync-Audio-Hub/releases) page:
+### Option 1 — Pre-built Windows Release (Recommended)
+1. Download the latest release zip from the [Releases](https://github.com/tpushkar071-hash/DualSync-Audio-Hub/releases) page:
    ```
-   DualSync_Audio_Hub_Setup.exe
+   DualSync-Audio-Hub-v1.0.0-win-x64.zip
    ```
-2. Run the installer and follow the setup wizard.
-3. The installer registers Desktop and Start Menu shortcuts and includes a clean Windows Uninstaller.
+2. Extract the zip folder and run `DualSync.exe`.
+   *(Requires Windows 10/11 x64 with [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0).)*
 
 ### Option 2 — Build from Source
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Aditesh-Singh/DualSync-Audio-Hub.git
+   git clone https://github.com/tpushkar071-hash/DualSync-Audio-Hub.git
    ```
 2. Navigate into the project folder:
    ```bash
@@ -193,7 +193,7 @@ DualSync-Audio-Hub/
 
 ## 👨‍💻 Contributors
 
-- **Aditesh Singh** — Developer ([@Aditesh-Singh](https://github.com/Aditesh-Singh))
+- **Pushkar Tiwari** — Developer ([@tpushkar071-hash](https://github.com/tpushkar071-hash))
 - **techmaster-cmd** — Development & Testing
 
 ---
