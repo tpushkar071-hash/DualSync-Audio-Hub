@@ -193,7 +193,7 @@ DualSync-Audio-Hub/
 
 ## 👨‍💻 Contributors
 
-- **Aditesh Singh** — Developer ([@Aditesh-Singh](https://github.com/Aditesh-Singh))
+- **Pushkar Tiwari** — Developer ([@tpushkar071-hash](https://github.com/tpushkar071-hash))
 - **techmaster-cmd** — Development & Testing
 
 ---
