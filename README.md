@@ -2,6 +2,9 @@
 
 > **Two Devices. One Sound.**
 
+[![Download & Install App](https://img.shields.io/badge/Download_%26_Install_App-v1.0.0_(Windows_x64)-2563EB?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/tpushkar071-hash/DualSync-Audio-Hub/releases/download/v1.0.0/DualSync-Audio-Hub-v1.0.0-win-x64.zip)
+[![View Releases](https://img.shields.io/badge/View_Releases-GitHub-1E293B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tpushkar071-hash/DualSync-Audio-Hub/releases)
+
 DualSync Audio Hub is a modern Windows desktop application that enables simultaneous audio playback across two independent audio devices (such as Bluetooth earbuds, wireless headphones, or external speakers).
 
 It captures system audio in real-time, splits the stream into two independent playback pipelines, and provides precision delay buffering, volume controls, waveform analytics, and hearing safety monitoring.
